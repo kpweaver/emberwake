@@ -2,3 +2,9 @@
 build/
 *.tmp
 .DS_Store
+
+# local working notes
+CLAUDE.md
+MECHANICS_REFERENCE.md
+MECHANICS_CHECKLIST.md
+ROADMAP.md

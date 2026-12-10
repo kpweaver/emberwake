@@ -2,7 +2,7 @@ class_name Rules
 extends RefCounted
 ## Centralised mechanical formulas. Pure static functions; every constant is
 ## read from rules/constants.json so it can be tuned or corrected without
-## touching logic. See MECHANICS_REFERENCE.md for sources and notes.
+## touching logic.
 
 const TPS: int = 100  ## simulation ticks per second
 const ATTRS: Array[String] = ["str", "int", "wil", "agi", "spd", "end", "per", "luc"]
