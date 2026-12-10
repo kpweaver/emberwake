@@ -1,0 +1,12 @@
+[
+{"id":"lantern","name":"The Lantern","desc":"Maximum magicka increased by half your Intelligence.","abilities":[{"eff":"fortify_max_magicka","mag":5}],"powers":[]},
+{"id":"hollow_moon","name":"The Hollow Moon","desc":"Magicka increased by 1.5x Intelligence, but magic bites you half again as hard.","abilities":[{"eff":"fortify_max_magicka","mag":15},{"eff":"weakness_magicka","mag":50}],"powers":[]},
+{"id":"anvil","name":"The Anvil","desc":"Fortify Endurance 15, Fortify Armorer 10.","abilities":[{"eff":"fortify_attribute","arg":"end","mag":15},{"eff":"fortify_skill","arg":"armorer","mag":10}],"powers":[]},
+{"id":"heron","name":"The Heron","desc":"Fortify Speed 15. Power: Heron's Stillness (invisibility).","abilities":[{"eff":"fortify_attribute","arg":"spd","mag":15}],"powers":["pw_stillness"]},
+{"id":"gull","name":"The Gull","desc":"Fortify Luck 20.","abilities":[{"eff":"fortify_attribute","arg":"luc","mag":20}],"powers":[]},
+{"id":"root","name":"The Root","desc":"Fortify Willpower 10. Power: Deeproot (slow healing).","abilities":[{"eff":"fortify_attribute","arg":"wil","mag":10}],"powers":["pw_deeproot"]},
+{"id":"knot","name":"The Knot","desc":"Fortify Security 15, Fortify Sneak 10.","abilities":[{"eff":"fortify_skill","arg":"security","mag":15},{"eff":"fortify_skill","arg":"sneak","mag":10}],"powers":[]},
+{"id":"scale","name":"The Scale","desc":"Fortify Mercantile 15, Speechcraft 10, Personality 5.","abilities":[{"eff":"fortify_skill","arg":"mercantile","mag":15},{"eff":"fortify_skill","arg":"speechcraft","mag":10},{"eff":"fortify_attribute","arg":"per","mag":5}],"powers":[]},
+{"id":"ember_star","name":"The Ember Star","desc":"Fortify Attack 10, Fortify Strength 5.","abilities":[{"eff":"fortify_attack","mag":10},{"eff":"fortify_attribute","arg":"str","mag":5}],"powers":[]},
+{"id":"veil","name":"The Veil","desc":"Sanctuary 15.","abilities":[{"eff":"sanctuary","mag":15}],"powers":[]}
+]

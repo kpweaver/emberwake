@@ -1,0 +1,2601 @@
+[
+{
+"id": "iron_dagger",
+"name": "iron dagger",
+"type": "weapon",
+"skill": "short_blade",
+"chop": [
+2,
+5
+],
+"slash": [
+2,
+5
+],
+"thrust": [
+4,
+6
+],
+"speed": 2.5,
+"reach": 1.0,
+"weight": 3,
+"value": 10,
+"health": 300,
+"ench_cap": 2
+},
+{
+"id": "steel_dagger",
+"name": "steel dagger",
+"type": "weapon",
+"skill": "short_blade",
+"chop": [
+3,
+6
+],
+"slash": [
+3,
+6
+],
+"thrust": [
+5,
+8
+],
+"speed": 2.5,
+"reach": 1.0,
+"weight": 3,
+"value": 25,
+"health": 400,
+"ench_cap": 3
+},
+{
+"id": "silver_stiletto",
+"name": "silver stiletto",
+"type": "weapon",
+"skill": "short_blade",
+"chop": [
+2,
+5
+],
+"slash": [
+2,
+5
+],
+"thrust": [
+6,
+11
+],
+"speed": 2.3,
+"reach": 1.0,
+"weight": 2.5,
+"value": 90,
+"health": 350,
+"ench_cap": 6
+},
+{
+"id": "iron_shortsword",
+"name": "iron shortsword",
+"type": "weapon",
+"skill": "short_blade",
+"chop": [
+4,
+9
+],
+"slash": [
+4,
+9
+],
+"thrust": [
+6,
+10
+],
+"speed": 2.0,
+"reach": 1.0,
+"weight": 8,
+"value": 20,
+"health": 500,
+"ench_cap": 3
+},
+{
+"id": "steel_shortsword",
+"name": "steel shortsword",
+"type": "weapon",
+"skill": "short_blade",
+"chop": [
+5,
+11
+],
+"slash": [
+5,
+11
+],
+"thrust": [
+7,
+13
+],
+"speed": 2.0,
+"reach": 1.0,
+"weight": 8,
+"value": 50,
+"health": 650,
+"ench_cap": 4
+},
+{
+"id": "blacksteel_tanto",
+"name": "blacksteel fang",
+"type": "weapon",
+"skill": "short_blade",
+"chop": [
+7,
+14
+],
+"slash": [
+7,
+14
+],
+"thrust": [
+9,
+17
+],
+"speed": 2.2,
+"reach": 1.0,
+"weight": 6,
+"value": 400,
+"health": 900,
+"ench_cap": 8
+},
+{
+"id": "iron_longsword",
+"name": "iron longsword",
+"type": "weapon",
+"skill": "long_blade",
+"chop": [
+2,
+12
+],
+"slash": [
+1,
+14
+],
+"thrust": [
+4,
+16
+],
+"speed": 1.35,
+"reach": 1.0,
+"weight": 20,
+"value": 40,
+"health": 800,
+"ench_cap": 4
+},
+{
+"id": "steel_longsword",
+"name": "steel longsword",
+"type": "weapon",
+"skill": "long_blade",
+"chop": [
+2,
+14
+],
+"slash": [
+1,
+16
+],
+"thrust": [
+4,
+20
+],
+"speed": 1.35,
+"reach": 1.0,
+"weight": 20,
+"value": 100,
+"health": 1000,
+"ench_cap": 5
+},
+{
+"id": "steel_sabre",
+"name": "steel sabre",
+"type": "weapon",
+"skill": "long_blade",
+"chop": [
+4,
+16
+],
+"slash": [
+5,
+20
+],
+"thrust": [
+1,
+6
+],
+"speed": 1.4,
+"reach": 1.0,
+"weight": 17,
+"value": 130,
+"health": 900,
+"ench_cap": 5
+},
+{
+"id": "silver_longsword",
+"name": "silver longsword",
+"type": "weapon",
+"skill": "long_blade",
+"chop": [
+2,
+15
+],
+"slash": [
+1,
+17
+],
+"thrust": [
+4,
+21
+],
+"speed": 1.35,
+"reach": 1.0,
+"weight": 18,
+"value": 320,
+"health": 640,
+"ench_cap": 9
+},
+{
+"id": "blacksteel_longsword",
+"name": "blacksteel longsword",
+"type": "weapon",
+"skill": "long_blade",
+"chop": [
+3,
+22
+],
+"slash": [
+2,
+26
+],
+"thrust": [
+5,
+30
+],
+"speed": 1.35,
+"reach": 1.0,
+"weight": 22,
+"value": 900,
+"health": 1600,
+"ench_cap": 10
+},
+{
+"id": "iron_greatsword",
+"name": "iron greatsword",
+"type": "weapon",
+"skill": "long_blade",
+"chop": [
+1,
+25
+],
+"slash": [
+1,
+28
+],
+"thrust": [
+1,
+20
+],
+"speed": 1.25,
+"reach": 1.0,
+"weight": 30,
+"value": 80,
+"health": 1400,
+"ench_cap": 5,
+"two_handed": true
+},
+{
+"id": "steel_greatsword",
+"name": "steel greatsword",
+"type": "weapon",
+"skill": "long_blade",
+"chop": [
+1,
+32
+],
+"slash": [
+1,
+36
+],
+"thrust": [
+1,
+24
+],
+"speed": 1.25,
+"reach": 1.0,
+"weight": 30,
+"value": 200,
+"health": 1800,
+"ench_cap": 7,
+"two_handed": true
+},
+{
+"id": "hand_axe",
+"name": "hand axe",
+"type": "weapon",
+"skill": "axe",
+"chop": [
+1,
+13
+],
+"slash": [
+1,
+9
+],
+"thrust": [
+1,
+3
+],
+"speed": 1.25,
+"reach": 1.0,
+"weight": 12,
+"value": 25,
+"health": 600,
+"ench_cap": 3
+},
+{
+"id": "steel_war_axe",
+"name": "steel war axe",
+"type": "weapon",
+"skill": "axe",
+"chop": [
+1,
+20
+],
+"slash": [
+1,
+12
+],
+"thrust": [
+1,
+4
+],
+"speed": 1.25,
+"reach": 1.0,
+"weight": 16,
+"value": 90,
+"health": 1000,
+"ench_cap": 5
+},
+{
+"id": "iron_battleaxe",
+"name": "iron battleaxe",
+"type": "weapon",
+"skill": "axe",
+"chop": [
+1,
+32
+],
+"slash": [
+1,
+26
+],
+"thrust": [
+1,
+6
+],
+"speed": 1.0,
+"reach": 1.0,
+"weight": 30,
+"value": 90,
+"health": 1200,
+"ench_cap": 5,
+"two_handed": true
+},
+{
+"id": "blacksteel_axe",
+"name": "blacksteel war axe",
+"type": "weapon",
+"skill": "axe",
+"chop": [
+2,
+32
+],
+"slash": [
+2,
+20
+],
+"thrust": [
+1,
+6
+],
+"speed": 1.25,
+"reach": 1.0,
+"weight": 18,
+"value": 850,
+"health": 1800,
+"ench_cap": 9
+},
+{
+"id": "club",
+"name": "wooden club",
+"type": "weapon",
+"skill": "blunt",
+"chop": [
+3,
+5
+],
+"slash": [
+2,
+4
+],
+"thrust": [
+1,
+3
+],
+"speed": 1.5,
+"reach": 1.0,
+"weight": 12,
+"value": 3,
+"health": 400,
+"ench_cap": 1
+},
+{
+"id": "iron_mace",
+"name": "iron mace",
+"type": "weapon",
+"skill": "blunt",
+"chop": [
+5,
+13
+],
+"slash": [
+4,
+12
+],
+"thrust": [
+1,
+3
+],
+"speed": 1.3,
+"reach": 1.0,
+"weight": 15,
+"value": 30,
+"health": 900,
+"ench_cap": 4
+},
+{
+"id": "steel_mace",
+"name": "steel mace",
+"type": "weapon",
+"skill": "blunt",
+"chop": [
+6,
+16
+],
+"slash": [
+5,
+15
+],
+"thrust": [
+1,
+4
+],
+"speed": 1.3,
+"reach": 1.0,
+"weight": 15,
+"value": 80,
+"health": 1200,
+"ench_cap": 5
+},
+{
+"id": "iron_warhammer",
+"name": "iron warhammer",
+"type": "weapon",
+"skill": "blunt",
+"chop": [
+1,
+35
+],
+"slash": [
+1,
+30
+],
+"thrust": [
+1,
+4
+],
+"speed": 1.0,
+"reach": 1.0,
+"weight": 32,
+"value": 100,
+"health": 1600,
+"ench_cap": 5,
+"two_handed": true
+},
+{
+"id": "oak_staff",
+"name": "oak staff",
+"type": "weapon",
+"skill": "blunt",
+"chop": [
+2,
+7
+],
+"slash": [
+3,
+8
+],
+"thrust": [
+1,
+5
+],
+"speed": 1.75,
+"reach": 1.8,
+"weight": 8,
+"value": 15,
+"health": 300,
+"ench_cap": 8,
+"two_handed": true
+},
+{
+"id": "iron_spear",
+"name": "iron spear",
+"type": "weapon",
+"skill": "spear",
+"chop": [
+1,
+4
+],
+"slash": [
+1,
+4
+],
+"thrust": [
+5,
+18
+],
+"speed": 1.0,
+"reach": 1.8,
+"weight": 14,
+"value": 30,
+"health": 700,
+"ench_cap": 4,
+"two_handed": true
+},
+{
+"id": "steel_spear",
+"name": "steel spear",
+"type": "weapon",
+"skill": "spear",
+"chop": [
+2,
+5
+],
+"slash": [
+2,
+5
+],
+"thrust": [
+6,
+22
+],
+"speed": 1.0,
+"reach": 1.8,
+"weight": 14,
+"value": 80,
+"health": 900,
+"ench_cap": 5,
+"two_handed": true
+},
+{
+"id": "steel_halberd",
+"name": "steel halberd",
+"type": "weapon",
+"skill": "spear",
+"chop": [
+1,
+20
+],
+"slash": [
+1,
+24
+],
+"thrust": [
+5,
+23
+],
+"speed": 1.0,
+"reach": 1.8,
+"weight": 24,
+"value": 170,
+"health": 1100,
+"ench_cap": 6,
+"two_handed": true
+},
+{
+"id": "shortbow",
+"name": "shortbow",
+"type": "weapon",
+"skill": "marksman",
+"chop": [
+1,
+10
+],
+"slash": [
+1,
+10
+],
+"thrust": [
+1,
+10
+],
+"speed": 1.0,
+"reach": 1.0,
+"weight": 4,
+"value": 25,
+"health": 400,
+"ench_cap": 3,
+"two_handed": true,
+"ranged": true
+},
+{
+"id": "longbow",
+"name": "longbow",
+"type": "weapon",
+"skill": "marksman",
+"chop": [
+1,
+20
+],
+"slash": [
+1,
+20
+],
+"thrust": [
+1,
+20
+],
+"speed": 1.0,
+"reach": 1.0,
+"weight": 8,
+"value": 80,
+"health": 600,
+"ench_cap": 5,
+"two_handed": true,
+"ranged": true
+},
+{
+"id": "horn_bow",
+"name": "hornbow",
+"type": "weapon",
+"skill": "marksman",
+"chop": [
+2,
+30
+],
+"slash": [
+2,
+30
+],
+"thrust": [
+2,
+30
+],
+"speed": 1.0,
+"reach": 1.0,
+"weight": 7,
+"value": 450,
+"health": 800,
+"ench_cap": 8,
+"two_handed": true,
+"ranged": true
+},
+{
+"id": "ghost_blade",
+"name": "ghost blade",
+"type": "weapon",
+"skill": "long_blade",
+"chop": [
+4,
+26
+],
+"slash": [
+2,
+30
+],
+"thrust": [
+6,
+32
+],
+"speed": 1.5,
+"reach": 1.0,
+"weight": 0,
+"value": 0,
+"health": 9999,
+"ench_cap": 0,
+"color": "80ffe0",
+"bound": true
+},
+{
+"id": "embertongue",
+"name": "Embertongue",
+"type": "weapon",
+"skill": "long_blade",
+"chop": [
+2,
+18
+],
+"slash": [
+1,
+20
+],
+"thrust": [
+4,
+24
+],
+"speed": 1.35,
+"reach": 1.0,
+"weight": 18,
+"value": 1400,
+"health": 1200,
+"ench_cap": 10,
+"color": "ff8040",
+"ench": {
+"mode": "strike",
+"effects": [
+{
+"eff": "fire_damage",
+"min": 5,
+"max": 15,
+"dur": 1
+}
+],
+"cost": 5,
+"max_charge": 100,
+"points": 10
+}
+},
+{
+"id": "gravebrand",
+"name": "Gravebrand",
+"type": "weapon",
+"skill": "blunt",
+"chop": [
+6,
+18
+],
+"slash": [
+5,
+16
+],
+"thrust": [
+1,
+4
+],
+"speed": 1.3,
+"reach": 1.0,
+"weight": 16,
+"value": 1200,
+"health": 1400,
+"ench_cap": 10,
+"color": "a0c0ff",
+"ench": {
+"mode": "strike",
+"effects": [
+{
+"eff": "frost_damage",
+"min": 5,
+"max": 15,
+"dur": 1
+},
+{
+"eff": "drain_attribute",
+"arg": "spd",
+"min": 10,
+"max": 10,
+"dur": 10
+}
+],
+"cost": 8,
+"max_charge": 120,
+"points": 12
+}
+},
+{
+"id": "arrow_iron",
+"name": "iron arrow",
+"type": "ammo",
+"dmg": [
+1,
+3
+],
+"weight": 0.1,
+"value": 1
+},
+{
+"id": "arrow_steel",
+"name": "steel arrow",
+"type": "ammo",
+"dmg": [
+1,
+5
+],
+"weight": 0.1,
+"value": 3
+},
+{
+"id": "arrow_silver",
+"name": "silver arrow",
+"type": "ammo",
+"dmg": [
+2,
+6
+],
+"weight": 0.1,
+"value": 9
+},
+{
+"id": "leather_helm",
+"name": "leather helm",
+"type": "armor",
+"slot": "helm",
+"ar": 5,
+"weight": 1.5,
+"value": 15,
+"health": 200,
+"ench_cap": 2
+},
+{
+"id": "leather_cuirass",
+"name": "leather cuirass",
+"type": "armor",
+"slot": "cuirass",
+"ar": 5,
+"weight": 12,
+"value": 50,
+"health": 300,
+"ench_cap": 2
+},
+{
+"id": "leather_pauldrons",
+"name": "leather pauldrons",
+"type": "armor",
+"slot": "pauldrons",
+"ar": 5,
+"weight": 4,
+"value": 24,
+"health": 200,
+"ench_cap": 2
+},
+{
+"id": "leather_greaves",
+"name": "leather greaves",
+"type": "armor",
+"slot": "greaves",
+"ar": 5,
+"weight": 6,
+"value": 30,
+"health": 200,
+"ench_cap": 2
+},
+{
+"id": "leather_boots",
+"name": "leather boots",
+"type": "armor",
+"slot": "boots",
+"ar": 5,
+"weight": 8,
+"value": 20,
+"health": 200,
+"ench_cap": 2
+},
+{
+"id": "leather_gauntlets",
+"name": "leather gauntlets",
+"type": "armor",
+"slot": "gauntlets",
+"ar": 5,
+"weight": 3,
+"value": 16,
+"health": 200,
+"ench_cap": 2
+},
+{
+"id": "buckler",
+"name": "leather buckler",
+"type": "armor",
+"slot": "shield",
+"ar": 5,
+"weight": 6,
+"value": 25,
+"health": 400,
+"ench_cap": 2
+},
+{
+"id": "eelskin_helm",
+"name": "eelskin helm",
+"type": "armor",
+"slot": "helm",
+"ar": 10,
+"weight": 1.5,
+"value": 90,
+"health": 400,
+"ench_cap": 3
+},
+{
+"id": "eelskin_cuirass",
+"name": "eelskin cuirass",
+"type": "armor",
+"slot": "cuirass",
+"ar": 10,
+"weight": 10,
+"value": 300,
+"health": 600,
+"ench_cap": 3
+},
+{
+"id": "eelskin_pauldrons",
+"name": "eelskin pauldrons",
+"type": "armor",
+"slot": "pauldrons",
+"ar": 10,
+"weight": 4,
+"value": 144,
+"health": 400,
+"ench_cap": 3
+},
+{
+"id": "eelskin_greaves",
+"name": "eelskin greaves",
+"type": "armor",
+"slot": "greaves",
+"ar": 10,
+"weight": 5,
+"value": 180,
+"health": 400,
+"ench_cap": 3
+},
+{
+"id": "eelskin_boots",
+"name": "eelskin boots",
+"type": "armor",
+"slot": "boots",
+"ar": 10,
+"weight": 7,
+"value": 120,
+"health": 400,
+"ench_cap": 3
+},
+{
+"id": "eelskin_gauntlets",
+"name": "eelskin gauntlets",
+"type": "armor",
+"slot": "gauntlets",
+"ar": 10,
+"weight": 3,
+"value": 96,
+"health": 400,
+"ench_cap": 3
+},
+{
+"id": "eelskin_shield",
+"name": "eelskin shield",
+"type": "armor",
+"slot": "shield",
+"ar": 10,
+"weight": 5,
+"value": 150,
+"health": 800,
+"ench_cap": 3
+},
+{
+"id": "ring_helm",
+"name": "ringmail helm",
+"type": "armor",
+"slot": "helm",
+"ar": 12,
+"weight": 4,
+"value": 37,
+"health": 480,
+"ench_cap": 4
+},
+{
+"id": "ring_cuirass",
+"name": "ringmail cuirass",
+"type": "armor",
+"slot": "cuirass",
+"ar": 12,
+"weight": 25,
+"value": 125,
+"health": 720,
+"ench_cap": 4
+},
+{
+"id": "ring_pauldrons",
+"name": "ringmail pauldrons",
+"type": "armor",
+"slot": "pauldrons",
+"ar": 12,
+"weight": 16,
+"value": 60,
+"health": 480,
+"ench_cap": 4
+},
+{
+"id": "ring_greaves",
+"name": "ringmail greaves",
+"type": "armor",
+"slot": "greaves",
+"ar": 12,
+"weight": 12,
+"value": 75,
+"health": 480,
+"ench_cap": 4
+},
+{
+"id": "ring_boots",
+"name": "ringmail boots",
+"type": "armor",
+"slot": "boots",
+"ar": 12,
+"weight": 16,
+"value": 50,
+"health": 480,
+"ench_cap": 4
+},
+{
+"id": "ring_gauntlets",
+"name": "ringmail gauntlets",
+"type": "armor",
+"slot": "gauntlets",
+"ar": 12,
+"weight": 8,
+"value": 40,
+"health": 480,
+"ench_cap": 4
+},
+{
+"id": "ring_shield",
+"name": "ringmail shield",
+"type": "armor",
+"slot": "shield",
+"ar": 12,
+"weight": 12,
+"value": 62,
+"health": 960,
+"ench_cap": 4
+},
+{
+"id": "scale_helm",
+"name": "bronze scale helm",
+"type": "armor",
+"slot": "helm",
+"ar": 20,
+"weight": 4,
+"value": 135,
+"health": 800,
+"ench_cap": 6
+},
+{
+"id": "scale_cuirass",
+"name": "bronze scale cuirass",
+"type": "armor",
+"slot": "cuirass",
+"ar": 20,
+"weight": 26,
+"value": 450,
+"health": 1200,
+"ench_cap": 6
+},
+{
+"id": "scale_pauldrons",
+"name": "bronze scale pauldrons",
+"type": "armor",
+"slot": "pauldrons",
+"ar": 20,
+"weight": 16,
+"value": 216,
+"health": 800,
+"ench_cap": 6
+},
+{
+"id": "scale_greaves",
+"name": "bronze scale greaves",
+"type": "armor",
+"slot": "greaves",
+"ar": 20,
+"weight": 13,
+"value": 270,
+"health": 800,
+"ench_cap": 6
+},
+{
+"id": "scale_boots",
+"name": "bronze scale boots",
+"type": "armor",
+"slot": "boots",
+"ar": 20,
+"weight": 17,
+"value": 180,
+"health": 800,
+"ench_cap": 6
+},
+{
+"id": "scale_gauntlets",
+"name": "bronze scale gauntlets",
+"type": "armor",
+"slot": "gauntlets",
+"ar": 20,
+"weight": 8,
+"value": 144,
+"health": 800,
+"ench_cap": 6
+},
+{
+"id": "scale_shield",
+"name": "bronze scale shield",
+"type": "armor",
+"slot": "shield",
+"ar": 20,
+"weight": 13,
+"value": 225,
+"health": 1600,
+"ench_cap": 6
+},
+{
+"id": "iron_helm",
+"name": "iron helm",
+"type": "armor",
+"slot": "helm",
+"ar": 10,
+"weight": 5,
+"value": 22,
+"health": 400,
+"ench_cap": 3
+},
+{
+"id": "iron_cuirass",
+"name": "iron cuirass",
+"type": "armor",
+"slot": "cuirass",
+"ar": 10,
+"weight": 35,
+"value": 75,
+"health": 600,
+"ench_cap": 3
+},
+{
+"id": "iron_pauldrons",
+"name": "iron pauldrons",
+"type": "armor",
+"slot": "pauldrons",
+"ar": 10,
+"weight": 20,
+"value": 36,
+"health": 400,
+"ench_cap": 3
+},
+{
+"id": "iron_greaves",
+"name": "iron greaves",
+"type": "armor",
+"slot": "greaves",
+"ar": 10,
+"weight": 18,
+"value": 45,
+"health": 400,
+"ench_cap": 3
+},
+{
+"id": "iron_boots",
+"name": "iron boots",
+"type": "armor",
+"slot": "boots",
+"ar": 10,
+"weight": 22,
+"value": 30,
+"health": 400,
+"ench_cap": 3
+},
+{
+"id": "iron_gauntlets",
+"name": "iron gauntlets",
+"type": "armor",
+"slot": "gauntlets",
+"ar": 10,
+"weight": 10,
+"value": 24,
+"health": 400,
+"ench_cap": 3
+},
+{
+"id": "iron_shield",
+"name": "iron shield",
+"type": "armor",
+"slot": "shield",
+"ar": 10,
+"weight": 18,
+"value": 37,
+"health": 800,
+"ench_cap": 3
+},
+{
+"id": "steel_helm",
+"name": "steel plate helm",
+"type": "armor",
+"slot": "helm",
+"ar": 16,
+"weight": 5,
+"value": 60,
+"health": 640,
+"ench_cap": 5
+},
+{
+"id": "steel_cuirass",
+"name": "steel plate cuirass",
+"type": "armor",
+"slot": "cuirass",
+"ar": 16,
+"weight": 33,
+"value": 200,
+"health": 960,
+"ench_cap": 5
+},
+{
+"id": "steel_pauldrons",
+"name": "steel plate pauldrons",
+"type": "armor",
+"slot": "pauldrons",
+"ar": 16,
+"weight": 20,
+"value": 96,
+"health": 640,
+"ench_cap": 5
+},
+{
+"id": "steel_greaves",
+"name": "steel plate greaves",
+"type": "armor",
+"slot": "greaves",
+"ar": 16,
+"weight": 16,
+"value": 120,
+"health": 640,
+"ench_cap": 5
+},
+{
+"id": "steel_boots",
+"name": "steel plate boots",
+"type": "armor",
+"slot": "boots",
+"ar": 16,
+"weight": 20,
+"value": 80,
+"health": 640,
+"ench_cap": 5
+},
+{
+"id": "steel_gauntlets",
+"name": "steel plate gauntlets",
+"type": "armor",
+"slot": "gauntlets",
+"ar": 16,
+"weight": 10,
+"value": 64,
+"health": 640,
+"ench_cap": 5
+},
+{
+"id": "steel_shield",
+"name": "steel plate shield",
+"type": "armor",
+"slot": "shield",
+"ar": 16,
+"weight": 17,
+"value": 100,
+"health": 1280,
+"ench_cap": 5
+},
+{
+"id": "blacksteel_helm",
+"name": "blacksteel helm",
+"type": "armor",
+"slot": "helm",
+"ar": 30,
+"weight": 5,
+"value": 450,
+"health": 1200,
+"ench_cap": 10
+},
+{
+"id": "blacksteel_cuirass",
+"name": "blacksteel cuirass",
+"type": "armor",
+"slot": "cuirass",
+"ar": 30,
+"weight": 36,
+"value": 1500,
+"health": 1800,
+"ench_cap": 10
+},
+{
+"id": "blacksteel_pauldrons",
+"name": "blacksteel pauldrons",
+"type": "armor",
+"slot": "pauldrons",
+"ar": 30,
+"weight": 20,
+"value": 720,
+"health": 1200,
+"ench_cap": 10
+},
+{
+"id": "blacksteel_greaves",
+"name": "blacksteel greaves",
+"type": "armor",
+"slot": "greaves",
+"ar": 30,
+"weight": 18,
+"value": 900,
+"health": 1200,
+"ench_cap": 10
+},
+{
+"id": "blacksteel_boots",
+"name": "blacksteel boots",
+"type": "armor",
+"slot": "boots",
+"ar": 30,
+"weight": 22,
+"value": 600,
+"health": 1200,
+"ench_cap": 10
+},
+{
+"id": "blacksteel_gauntlets",
+"name": "blacksteel gauntlets",
+"type": "armor",
+"slot": "gauntlets",
+"ar": 30,
+"weight": 10,
+"value": 480,
+"health": 1200,
+"ench_cap": 10
+},
+{
+"id": "blacksteel_shield",
+"name": "blacksteel shield",
+"type": "armor",
+"slot": "shield",
+"ar": 30,
+"weight": 18,
+"value": 750,
+"health": 2400,
+"ench_cap": 10
+},
+{
+"id": "robe_common",
+"name": "homespun robe",
+"type": "clothing",
+"slot": "robe",
+"weight": 3,
+"value": 8,
+"ench_cap": 5
+},
+{
+"id": "robe_fine",
+"name": "embroidered robe",
+"type": "clothing",
+"slot": "robe",
+"weight": 3,
+"value": 120,
+"ench_cap": 20
+},
+{
+"id": "ring_copper",
+"name": "copper ring",
+"type": "clothing",
+"slot": "ring",
+"weight": 0.1,
+"value": 10,
+"ench_cap": 5,
+"glyph": "="
+},
+{
+"id": "ring_silver",
+"name": "silver ring",
+"type": "clothing",
+"slot": "ring",
+"weight": 0.1,
+"value": 80,
+"ench_cap": 15,
+"glyph": "="
+},
+{
+"id": "amulet_bone",
+"name": "bone amulet",
+"type": "clothing",
+"slot": "amulet",
+"weight": 0.2,
+"value": 15,
+"ench_cap": 8
+},
+{
+"id": "amulet_silver",
+"name": "silver amulet",
+"type": "clothing",
+"slot": "amulet",
+"weight": 0.2,
+"value": 120,
+"ench_cap": 25
+},
+{
+"id": "ring_warding",
+"name": "ring of the tide",
+"type": "clothing",
+"slot": "ring",
+"weight": 0.1,
+"value": 600,
+"ench_cap": 30,
+"glyph": "=",
+"color": "60c0ff",
+"ench": {
+"mode": "constant",
+"effects": [
+{
+"eff": "sanctuary",
+"mag": 10
+},
+{
+"eff": "resist_frost",
+"mag": 20
+}
+],
+"points": 20
+}
+},
+{
+"id": "amulet_owl",
+"name": "owl-eye amulet",
+"type": "clothing",
+"slot": "amulet",
+"weight": 0.2,
+"value": 350,
+"ench_cap": 25,
+"color": "e0e080",
+"ench": {
+"mode": "constant",
+"effects": [
+{
+"eff": "night_eye",
+"mag": 40
+}
+],
+"points": 10
+}
+},
+{
+"id": "ring_mending",
+"name": "ring of mending",
+"type": "clothing",
+"slot": "ring",
+"weight": 0.1,
+"value": 450,
+"ench_cap": 15,
+"glyph": "=",
+"color": "ff80a0",
+"ench": {
+"mode": "use",
+"effects": [
+{
+"eff": "restore_health",
+"min": 10,
+"max": 20,
+"dur": 1
+}
+],
+"cost": 8,
+"max_charge": 60,
+"points": 10
+}
+},
+{
+"id": "potion_mending",
+"name": "potion of mending",
+"type": "potion",
+"effects": [
+{
+"eff": "restore_health",
+"mag": 10,
+"dur": 5
+}
+],
+"weight": 0.5,
+"value": 25,
+"color": "e06090"
+},
+{
+"id": "potion_mending_strong",
+"name": "strong potion of mending",
+"type": "potion",
+"effects": [
+{
+"eff": "restore_health",
+"mag": 20,
+"dur": 5
+}
+],
+"weight": 0.5,
+"value": 90,
+"color": "e06090"
+},
+{
+"id": "potion_vigor",
+"name": "potion of vigor",
+"type": "potion",
+"effects": [
+{
+"eff": "restore_fatigue",
+"mag": 20,
+"dur": 5
+}
+],
+"weight": 0.5,
+"value": 12,
+"color": "60d060"
+},
+{
+"id": "potion_clarity",
+"name": "potion of clarity",
+"type": "potion",
+"effects": [
+{
+"eff": "restore_magicka",
+"mag": 10,
+"dur": 5
+}
+],
+"weight": 0.5,
+"value": 40,
+"color": "6080ff"
+},
+{
+"id": "potion_oxblood",
+"name": "oxblood draught",
+"type": "potion",
+"effects": [
+{
+"eff": "fortify_attribute",
+"arg": "str",
+"mag": 20,
+"dur": 60
+}
+],
+"weight": 0.5,
+"value": 45,
+"color": "c04020"
+},
+{
+"id": "potion_fleet",
+"name": "fleetfoot draught",
+"type": "potion",
+"effects": [
+{
+"eff": "fortify_attribute",
+"arg": "spd",
+"mag": 20,
+"dur": 60
+}
+],
+"weight": 0.5,
+"value": 45,
+"color": "e0e040"
+},
+{
+"id": "potion_cure_disease",
+"name": "fever tonic",
+"type": "potion",
+"effects": [
+{
+"eff": "cure_disease"
+}
+],
+"weight": 0.5,
+"value": 30,
+"color": "a0e0a0"
+},
+{
+"id": "potion_cure_poison",
+"name": "antivenom",
+"type": "potion",
+"effects": [
+{
+"eff": "cure_poison"
+}
+],
+"weight": 0.5,
+"value": 20,
+"color": "a0e0a0"
+},
+{
+"id": "potion_shadow",
+"name": "shadow tincture",
+"type": "potion",
+"effects": [
+{
+"eff": "chameleon",
+"mag": 30,
+"dur": 30
+}
+],
+"weight": 0.5,
+"value": 50,
+"color": "8060a0"
+},
+{
+"id": "potion_firewall",
+"name": "ashwater",
+"type": "potion",
+"effects": [
+{
+"eff": "resist_fire",
+"mag": 50,
+"dur": 60
+}
+],
+"weight": 0.5,
+"value": 40,
+"color": "ff9040"
+},
+{
+"id": "marsh_lily",
+"name": "marsh lily",
+"type": "ingredient",
+"effects": [
+{
+"eff": "restore_health"
+},
+{
+"eff": "drain_attribute",
+"arg": "spd"
+},
+{
+"eff": "resist_poison"
+},
+{
+"eff": "fortify_attribute",
+"arg": "per"
+}
+],
+"weight": 0.1,
+"value": 2
+},
+{
+"id": "sedge_root",
+"name": "sedge root",
+"type": "ingredient",
+"effects": [
+{
+"eff": "restore_fatigue"
+},
+{
+"eff": "fortify_attribute",
+"arg": "end"
+},
+{
+"eff": "burden"
+},
+{
+"eff": "restore_health"
+}
+],
+"weight": 0.1,
+"value": 1
+},
+{
+"id": "gullwort",
+"name": "gullwort",
+"type": "ingredient",
+"effects": [
+{
+"eff": "restore_fatigue"
+},
+{
+"eff": "resist_frost"
+},
+{
+"eff": "fortify_attribute",
+"arg": "agi"
+},
+{
+"eff": "drain_fatigue"
+}
+],
+"weight": 0.1,
+"value": 1
+},
+{
+"id": "saltcap",
+"name": "saltcap mushroom",
+"type": "ingredient",
+"effects": [
+{
+"eff": "restore_magicka"
+},
+{
+"eff": "drain_attribute",
+"arg": "int"
+},
+{
+"eff": "night_eye"
+},
+{
+"eff": "poison"
+}
+],
+"weight": 0.1,
+"value": 4
+},
+{
+"id": "glowcap",
+"name": "glowcap mushroom",
+"type": "ingredient",
+"effects": [
+{
+"eff": "light"
+},
+{
+"eff": "restore_magicka"
+},
+{
+"eff": "fortify_attribute",
+"arg": "wil"
+},
+{
+"eff": "weakness_fire"
+}
+],
+"weight": 0.1,
+"value": 5
+},
+{
+"id": "emberbloom",
+"name": "emberbloom petal",
+"type": "ingredient",
+"effects": [
+{
+"eff": "resist_fire"
+},
+{
+"eff": "fire_damage"
+},
+{
+"eff": "fortify_attribute",
+"arg": "str"
+},
+{
+"eff": "restore_magicka"
+}
+],
+"weight": 0.1,
+"value": 8
+},
+{
+"id": "ashmoss",
+"name": "ash moss",
+"type": "ingredient",
+"effects": [
+{
+"eff": "resist_fire"
+},
+{
+"eff": "cure_disease"
+},
+{
+"eff": "drain_attribute",
+"arg": "per"
+},
+{
+"eff": "shield"
+}
+],
+"weight": 0.1,
+"value": 6
+},
+{
+"id": "bog_strider_gland",
+"name": "strider gland",
+"type": "ingredient",
+"effects": [
+{
+"eff": "poison"
+},
+{
+"eff": "cure_poison"
+},
+{
+"eff": "fortify_attribute",
+"arg": "spd"
+},
+{
+"eff": "paralyze"
+}
+],
+"weight": 0.1,
+"value": 10
+},
+{
+"id": "crab_meat",
+"name": "crab meat",
+"type": "ingredient",
+"effects": [
+{
+"eff": "restore_fatigue"
+},
+{
+"eff": "fortify_attribute",
+"arg": "str"
+},
+{
+"eff": "resist_shock"
+},
+{
+"eff": "feather"
+}
+],
+"weight": 0.5,
+"value": 2
+},
+{
+"id": "rat_tail",
+"name": "rat tail",
+"type": "ingredient",
+"effects": [
+{
+"eff": "drain_fatigue"
+},
+{
+"eff": "poison"
+},
+{
+"eff": "fortify_attribute",
+"arg": "agi"
+},
+{
+"eff": "chameleon"
+}
+],
+"weight": 0.1,
+"value": 1
+},
+{
+"id": "wisp_dust",
+"name": "wisp dust",
+"type": "ingredient",
+"effects": [
+{
+"eff": "light"
+},
+{
+"eff": "shock_damage"
+},
+{
+"eff": "sanctuary"
+},
+{
+"eff": "fortify_max_magicka"
+}
+],
+"weight": 0.1,
+"value": 25
+},
+{
+"id": "grave_dust",
+"name": "grave dust",
+"type": "ingredient",
+"effects": [
+{
+"eff": "drain_health"
+},
+{
+"eff": "frost_damage"
+},
+{
+"eff": "restore_magicka"
+},
+{
+"eff": "invisibility"
+}
+],
+"weight": 0.1,
+"value": 15
+},
+{
+"id": "bone_meal",
+"name": "bone meal",
+"type": "ingredient",
+"effects": [
+{
+"eff": "fortify_attribute",
+"arg": "end"
+},
+{
+"eff": "drain_attribute",
+"arg": "agi"
+},
+{
+"eff": "frost_damage"
+},
+{
+"eff": "shield"
+}
+],
+"weight": 0.1,
+"value": 3
+},
+{
+"id": "brass_filings",
+"name": "brass filings",
+"type": "ingredient",
+"effects": [
+{
+"eff": "resist_shock"
+},
+{
+"eff": "shield"
+},
+{
+"eff": "burden"
+},
+{
+"eff": "fortify_attack"
+}
+],
+"weight": 0.1,
+"value": 12
+},
+{
+"id": "hollow_heart",
+"name": "hollow heart",
+"type": "ingredient",
+"effects": [
+{
+"eff": "fortify_health"
+},
+{
+"eff": "fire_damage"
+},
+{
+"eff": "fortify_attribute",
+"arg": "wil"
+},
+{
+"eff": "absorb_health"
+}
+],
+"weight": 1.0,
+"value": 120
+},
+{
+"id": "eel_oil",
+"name": "eel oil",
+"type": "ingredient",
+"effects": [
+{
+"eff": "resist_frost"
+},
+{
+"eff": "feather"
+},
+{
+"eff": "chameleon"
+},
+{
+"eff": "fortify_attribute",
+"arg": "spd"
+}
+],
+"weight": 0.1,
+"value": 6
+},
+{
+"id": "hound_fang",
+"name": "marsh hound fang",
+"type": "ingredient",
+"effects": [
+{
+"eff": "fortify_attack"
+},
+{
+"eff": "drain_attribute",
+"arg": "per"
+},
+{
+"eff": "fortify_attribute",
+"arg": "str"
+},
+{
+"eff": "damage_fatigue"
+}
+],
+"weight": 0.1,
+"value": 5
+},
+{
+"id": "bread",
+"name": "loaf of bread",
+"type": "ingredient",
+"effects": [
+{
+"eff": "restore_fatigue"
+},
+{
+"eff": "fortify_attribute",
+"arg": "end"
+},
+{
+"eff": "restore_health"
+},
+{
+"eff": "feather"
+}
+],
+"weight": 0.3,
+"value": 1
+},
+{
+"id": "lockpick_crude",
+"name": "crude lockpick",
+"type": "tool",
+"tool": "lockpick",
+"quality": 1.0,
+"uses": 25,
+"value": 12,
+"weight": 0.2
+},
+{
+"id": "lockpick_fine",
+"name": "fine lockpick",
+"type": "tool",
+"tool": "lockpick",
+"quality": 1.3,
+"uses": 25,
+"value": 60,
+"weight": 0.2
+},
+{
+"id": "lockpick_master",
+"name": "master's lockpick",
+"type": "tool",
+"tool": "lockpick",
+"quality": 1.6,
+"uses": 25,
+"value": 250,
+"weight": 0.2
+},
+{
+"id": "probe_crude",
+"name": "crude probe",
+"type": "tool",
+"tool": "probe",
+"quality": 1.0,
+"uses": 25,
+"value": 10,
+"weight": 0.2
+},
+{
+"id": "probe_fine",
+"name": "fine probe",
+"type": "tool",
+"tool": "probe",
+"quality": 1.3,
+"uses": 25,
+"value": 50,
+"weight": 0.2
+},
+{
+"id": "hammer_apprentice",
+"name": "tinker's hammer",
+"type": "tool",
+"tool": "hammer",
+"quality": 0.5,
+"uses": 20,
+"value": 10,
+"weight": 1
+},
+{
+"id": "hammer_journeyman",
+"name": "smith's hammer",
+"type": "tool",
+"tool": "hammer",
+"quality": 1.0,
+"uses": 20,
+"value": 40,
+"weight": 1
+},
+{
+"id": "hammer_master",
+"name": "master's tongs",
+"type": "tool",
+"tool": "hammer",
+"quality": 1.5,
+"uses": 20,
+"value": 180,
+"weight": 1
+},
+{
+"id": "mortar_apprentice",
+"name": "clay mortar",
+"type": "apparatus",
+"quality": 0.5,
+"value": 20,
+"weight": 2
+},
+{
+"id": "mortar_journeyman",
+"name": "stone mortar",
+"type": "apparatus",
+"quality": 1.0,
+"value": 120,
+"weight": 3
+},
+{
+"id": "mortar_master",
+"name": "brass mortar",
+"type": "apparatus",
+"quality": 1.5,
+"value": 600,
+"weight": 3
+},
+{
+"id": "soulgem_petty",
+"name": "petty soul shard",
+"type": "soulgem",
+"capacity": 30,
+"value": 15,
+"weight": 0.2
+},
+{
+"id": "soulgem_lesser",
+"name": "lesser soul shard",
+"type": "soulgem",
+"capacity": 60,
+"value": 45,
+"weight": 0.2
+},
+{
+"id": "soulgem_common",
+"name": "soul shard",
+"type": "soulgem",
+"capacity": 120,
+"value": 120,
+"weight": 0.2
+},
+{
+"id": "soulgem_greater",
+"name": "greater soul shard",
+"type": "soulgem",
+"capacity": 180,
+"value": 400,
+"weight": 0.2
+},
+{
+"id": "torch",
+"name": "pitch torch",
+"type": "light",
+"radius": 4,
+"value": 2,
+"weight": 1
+},
+{
+"id": "lantern",
+"name": "storm lantern",
+"type": "light",
+"radius": 6,
+"value": 40,
+"weight": 2
+},
+{
+"id": "scroll_flame",
+"name": "scroll of the kiln",
+"type": "scroll",
+"effects": [
+{
+"eff": "fire_damage",
+"min": 20,
+"max": 40,
+"dur": 1,
+"area": 10,
+"range": "target"
+}
+],
+"value": 80,
+"weight": 0.1
+},
+{
+"id": "scroll_knock",
+"name": "scroll of open ways",
+"type": "scroll",
+"effects": [
+{
+"eff": "open",
+"min": 50,
+"max": 50,
+"range": "touch"
+}
+],
+"value": 60,
+"weight": 0.1
+},
+{
+"id": "scroll_return",
+"name": "scroll of homecoming",
+"type": "scroll",
+"effects": [
+{
+"eff": "return"
+}
+],
+"value": 70,
+"weight": 0.1
+},
+{
+"id": "scroll_ward",
+"name": "scroll of the bulwark",
+"type": "scroll",
+"effects": [
+{
+"eff": "shield",
+"min": 40,
+"max": 40,
+"dur": 60
+}
+],
+"value": 60,
+"weight": 0.1
+},
+{
+"id": "scroll_unseen",
+"name": "scroll of the unseen",
+"type": "scroll",
+"effects": [
+{
+"eff": "invisibility",
+"dur": 40
+}
+],
+"value": 90,
+"weight": 0.1
+},
+{
+"id": "scroll_purge",
+"name": "scroll of clean blood",
+"type": "scroll",
+"effects": [
+{
+"eff": "cure_disease"
+},
+{
+"eff": "cure_poison"
+}
+],
+"value": 50,
+"weight": 0.1
+},
+{
+"id": "book_long_blade",
+"name": "\"The Level Edge\"",
+"type": "book",
+"skill": "long_blade",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_axe",
+"name": "\"Notes on the Felling Stroke\"",
+"type": "book",
+"skill": "axe",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_blunt",
+"name": "\"The Honest Mace\"",
+"type": "book",
+"skill": "blunt",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_spear",
+"name": "\"Nine Paces of Reach\"",
+"type": "book",
+"skill": "spear",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_block",
+"name": "\"Behind the Rim\"",
+"type": "book",
+"skill": "block",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_armorer",
+"name": "\"The Tinker's Year\"",
+"type": "book",
+"skill": "armorer",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_heavy_armor",
+"name": "\"Walking in Iron\"",
+"type": "book",
+"skill": "heavy_armor",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_medium_armor",
+"name": "\"Rings and Scales\"",
+"type": "book",
+"skill": "medium_armor",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_light_armor",
+"name": "\"Hide and Wax\"",
+"type": "book",
+"skill": "light_armor",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_athletics",
+"name": "\"The Long Road Run\"",
+"type": "book",
+"skill": "athletics",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_destruction",
+"name": "\"Kiln Catechism\"",
+"type": "book",
+"skill": "destruction",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_alteration",
+"name": "\"On Weight and Ward\"",
+"type": "book",
+"skill": "alteration",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_illusion",
+"name": "\"What the Eye Agrees To\"",
+"type": "book",
+"skill": "illusion",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_conjuration",
+"name": "\"Company of Bones\"",
+"type": "book",
+"skill": "conjuration",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_mysticism",
+"name": "\"The Anchor and the Thread\"",
+"type": "book",
+"skill": "mysticism",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_restoration",
+"name": "\"A Wayfarer's Poultices\"",
+"type": "book",
+"skill": "restoration",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_enchant",
+"name": "\"Shard and Setting\"",
+"type": "book",
+"skill": "enchant",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_alchemy",
+"name": "\"Bog Kitchen\"",
+"type": "book",
+"skill": "alchemy",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_unarmored",
+"name": "\"The Open Hand Sutra\"",
+"type": "book",
+"skill": "unarmored",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_security",
+"name": "\"Seven Pins\"",
+"type": "book",
+"skill": "security",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_sneak",
+"name": "\"Soft Soles\"",
+"type": "book",
+"skill": "sneak",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_short_blade",
+"name": "\"The Brief Argument\"",
+"type": "book",
+"skill": "short_blade",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_marksman",
+"name": "\"Windage\"",
+"type": "book",
+"skill": "marksman",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_mercantile",
+"name": "\"Ledger of a Lean Year\"",
+"type": "book",
+"skill": "mercantile",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_speechcraft",
+"name": "\"Fair Words\"",
+"type": "book",
+"skill": "speechcraft",
+"value": 150,
+"weight": 1
+},
+{
+"id": "book_hand_to_hand",
+"name": "\"Knuckle Almanac\"",
+"type": "book",
+"skill": "hand_to_hand",
+"value": 150,
+"weight": 1
+},
+{
+"id": "gold_trinket",
+"name": "gilt trinket",
+"type": "misc",
+"value": 25,
+"weight": 0.2
+},
+{
+"id": "silver_cup",
+"name": "silver cup",
+"type": "misc",
+"value": 40,
+"weight": 0.5
+},
+{
+"id": "pearl",
+"name": "marsh pearl",
+"type": "misc",
+"value": 100,
+"weight": 0.1,
+"color": "f0f0ff"
+},
+{
+"id": "amber",
+"name": "amber lump",
+"type": "misc",
+"value": 60,
+"weight": 0.2,
+"color": "ffb020"
+},
+{
+"id": "brass_cog",
+"name": "brass cog",
+"type": "misc",
+"value": 20,
+"weight": 0.5,
+"color": "c8a040"
+},
+{
+"id": "brass_core",
+"name": "humming brass core",
+"type": "misc",
+"value": 220,
+"weight": 2,
+"color": "ffd040"
+},
+{
+"id": "smuggled_silk",
+"name": "bolt of smuggled silk",
+"type": "misc",
+"value": 150,
+"weight": 2,
+"color": "c040a0"
+},
+{
+"id": "barrow_seal",
+"name": "barrow-king's seal",
+"type": "misc",
+"value": 300,
+"weight": 0.5,
+"color": "e0e0a0",
+"quest": true
+},
+{
+"id": "tax_ledger",
+"name": "stolen tax ledger",
+"type": "misc",
+"value": 50,
+"weight": 1,
+"quest": true
+},
+{
+"id": "sealed_letter",
+"name": "sealed letter",
+"type": "misc",
+"value": 5,
+"weight": 0.1,
+"quest": true
+},
+{
+"id": "hollow_idol",
+"name": "idol of the Hollow King",
+"type": "misc",
+"value": 800,
+"weight": 3,
+"color": "ff4060",
+"quest": true
+},
+{
+"id": "resonator",
+"name": "Kesh resonator",
+"type": "misc",
+"value": 500,
+"weight": 2,
+"color": "ffd040",
+"quest": true
+},
+{
+"id": "writ_of_release",
+"name": "writ of release",
+"type": "misc",
+"value": 1,
+"weight": 0.1
+},
+{
+"id": "gold",
+"name": "gold coin",
+"type": "gold",
+"weight": 0,
+"value": 1,
+"glyph": "$",
+"color": "ffd700"
+}
+]

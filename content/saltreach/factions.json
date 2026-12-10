@@ -1,0 +1,142 @@
+[
+{
+"id": "reach_wardens",
+"name": "Reach Wardens",
+"desc": "The thin line of law on the coast.",
+"skills": [
+"long_blade",
+"block",
+"athletics",
+"marksman",
+"medium_armor",
+"spear"
+],
+"attrs": [
+"str",
+"end"
+],
+"ranks": [
+"Deputy",
+"Warden",
+"Reeve"
+]
+},
+{
+"id": "iron_covenant",
+"name": "Iron Covenant",
+"desc": "Chartered mercenaries.",
+"skills": [
+"long_blade",
+"axe",
+"blunt",
+"heavy_armor",
+"block",
+"armorer"
+],
+"attrs": [
+"str",
+"end"
+],
+"ranks": [
+"Recruit",
+"Shieldhand",
+"Blade-Sworn",
+"Captain",
+"Marshal"
+]
+},
+{
+"id": "quiet_hand",
+"name": "The Quiet Hand",
+"desc": "A fellowship of thieves.",
+"skills": [
+"sneak",
+"security",
+"short_blade",
+"light_armor",
+"marksman",
+"mercantile"
+],
+"attrs": [
+"agi",
+"per"
+],
+"ranks": [
+"Fingers",
+"Footpad",
+"Shadow",
+"Keymaster",
+"Whisper"
+]
+},
+{
+"id": "lanternwrights",
+"name": "Lanternwrights",
+"desc": "College of practical sorcery.",
+"skills": [
+"destruction",
+"alteration",
+"mysticism",
+"enchant",
+"alchemy",
+"illusion"
+],
+"attrs": [
+"int",
+"wil"
+],
+"ranks": [
+"Novice",
+"Kindler",
+"Wright",
+"Magister",
+"Arch-Lantern"
+]
+},
+{
+"id": "tide_shrine",
+"name": "Shrine of the Tide Mother",
+"desc": "Healers and keepers of the dead.",
+"skills": [
+"restoration",
+"speechcraft",
+"alchemy",
+"blunt",
+"unarmored",
+"conjuration"
+],
+"attrs": [
+"wil",
+"per"
+],
+"ranks": [
+"Layfolk",
+"Acolyte",
+"Tidewalker",
+"Shrine-Keeper"
+]
+},
+{
+"id": "house_morvane",
+"name": "House Morvane",
+"desc": "Merchant princes of Caldwick.",
+"skills": [
+"mercantile",
+"speechcraft",
+"short_blade",
+"light_armor",
+"illusion",
+"security"
+],
+"attrs": [
+"per",
+"int"
+],
+"ranks": [
+"Retainer",
+"Agent",
+"Factor",
+"Kinsworn"
+]
+}
+]

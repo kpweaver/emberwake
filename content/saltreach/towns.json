@@ -1,0 +1,209 @@
+[
+{
+"id": "gulls_rest",
+"name": "Gull's Rest",
+"x": 14,
+"y": 62,
+"w": 30,
+"h": 18,
+"start": [
+14,
+10
+],
+"buildings": [
+{
+"name": "Customs Hut",
+"x": 10,
+"y": 3,
+"w": 9,
+"h": 6,
+"door": "s",
+"npcs": [
+"warden_hesk"
+]
+},
+{
+"name": "Oakum's Chandlery",
+"x": 21,
+"y": 3,
+"w": 8,
+"h": 6,
+"door": "s",
+"npcs": [
+"trader_mirelle"
+]
+},
+{
+"name": "Reed House",
+"x": 2,
+"y": 10,
+"w": 7,
+"h": 6,
+"door": "e",
+"npcs": [
+"fen_asha"
+]
+},
+{
+"name": "Brann's Yard",
+"x": 21,
+"y": 11,
+"w": 8,
+"h": 6,
+"door": "w",
+"npcs": [
+"old_brann"
+]
+}
+],
+"outdoor": [
+"fisher_tull",
+"townsfolk"
+]
+},
+{
+"id": "harrowmead",
+"name": "Harrowmead",
+"x": 58,
+"y": 38,
+"w": 34,
+"h": 20,
+"buildings": [
+{
+"name": "Ironhand Forge",
+"x": 2,
+"y": 2,
+"w": 9,
+"h": 6,
+"door": "s",
+"npcs": [
+"smith_dorga"
+]
+},
+{
+"name": "Covenant Hall",
+"x": 13,
+"y": 2,
+"w": 10,
+"h": 6,
+"door": "s",
+"npcs": [
+"covenant_marshal"
+]
+},
+{
+"name": "The Barley Mow",
+"x": 25,
+"y": 2,
+"w": 8,
+"h": 6,
+"door": "s",
+"npcs": [
+"innkeep_pol",
+"quiet_sela"
+]
+},
+{
+"name": "Tide Shrine",
+"x": 3,
+"y": 12,
+"w": 10,
+"h": 7,
+"door": "e",
+"npcs": [
+"tide_priest"
+],
+"altar": true
+},
+{
+"name": "Wen's Farmhouse",
+"x": 24,
+"y": 13,
+"w": 8,
+"h": 6,
+"door": "w",
+"npcs": [
+"farmer_wen"
+]
+}
+],
+"outdoor": [
+"town_guard",
+"townsfolk",
+"townsfolk"
+]
+},
+{
+"id": "caldwick",
+"name": "Caldwick",
+"x": 98,
+"y": 10,
+"w": 36,
+"h": 22,
+"walled": true,
+"buildings": [
+{
+"name": "Lanternwrights' College",
+"x": 3,
+"y": 3,
+"w": 12,
+"h": 7,
+"door": "s",
+"npcs": [
+"lantern_magister",
+"enchanter_quill"
+]
+},
+{
+"name": "Morvane Counting-House",
+"x": 18,
+"y": 3,
+"w": 10,
+"h": 6,
+"door": "s",
+"npcs": [
+"steward_caul"
+]
+},
+{
+"name": "Garrison Stores",
+"x": 3,
+"y": 13,
+"w": 9,
+"h": 6,
+"door": "e",
+"npcs": [
+"armorer_vesk"
+]
+},
+{
+"name": "Koll's Emporium",
+"x": 16,
+"y": 14,
+"w": 8,
+"h": 6,
+"door": "n",
+"npcs": [
+"trader_bessa"
+]
+},
+{
+"name": "The Pit",
+"x": 26,
+"y": 13,
+"w": 7,
+"h": 6,
+"door": "w",
+"npcs": [
+"brawler_kott"
+]
+}
+],
+"outdoor": [
+"town_guard",
+"town_guard",
+"townsfolk",
+"townsfolk"
+]
+}
+]

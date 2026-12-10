@@ -1,0 +1,74 @@
+[
+{
+"id": "wreckers_grotto",
+"name": "Wreckers' Grotto",
+"type": "cave",
+"x": 20,
+"y": 44,
+"levels": 2,
+"table": "cave_wreckers",
+"boss": "npc:wrecker_chief",
+"relic": "smuggled_silk",
+"min_level": 1
+},
+{
+"id": "sedge_barrow",
+"name": "Sedge Barrow",
+"type": "tomb",
+"x": 50,
+"y": 66,
+"levels": 2,
+"table": "tomb",
+"boss": "barrow_king",
+"relic": "barrow_seal",
+"min_level": 3
+},
+{
+"id": "boar_den",
+"name": "Cinderhill Den",
+"type": "cave",
+"x": 70,
+"y": 24,
+"levels": 1,
+"table": "cave_beasts",
+"boss": "reed_stalker",
+"relic": "amber",
+"min_level": 2
+},
+{
+"id": "undervault_kesh",
+"name": "Undervault Kesh",
+"type": "ruin",
+"x": 108,
+"y": 48,
+"levels": 3,
+"table": "ruin",
+"boss": "kesh_warden",
+"relic": "resonator",
+"min_level": 6
+},
+{
+"id": "wight_barrow",
+"name": "Thornmound",
+"type": "tomb",
+"x": 84,
+"y": 14,
+"levels": 2,
+"table": "tomb",
+"boss": "pale_shade",
+"relic": "tax_ledger",
+"min_level": 4
+},
+{
+"id": "hollow_shrine",
+"name": "Shrine of the Hollow King",
+"type": "shrine",
+"x": 126,
+"y": 70,
+"levels": 3,
+"table": "shrine",
+"boss": "hollow_herald",
+"relic": "hollow_idol",
+"min_level": 9
+}
+]

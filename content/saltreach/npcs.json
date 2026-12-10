@@ -1,0 +1,594 @@
+[
+{
+"id": "wrecker",
+"name": "wrecker",
+"race": "saltborn",
+"cls": "cutpurse",
+"level": 2,
+"glyph": "@",
+"color": "c07050",
+"disp": 40,
+"gold": 30,
+"hostile": true,
+"gear": [
+"iron_dagger",
+"leather_cuirass"
+],
+"loot": "bandit",
+"generic": true
+},
+{
+"id": "wrecker_bow",
+"name": "wrecker archer",
+"race": "saltborn",
+"cls": "marshwarden",
+"level": 3,
+"glyph": "@",
+"color": "c09050",
+"disp": 40,
+"gold": 30,
+"hostile": true,
+"gear": [
+"shortbow",
+"arrow_iron:20",
+"iron_dagger",
+"leather_cuirass"
+],
+"loot": "bandit",
+"generic": true
+},
+{
+"id": "wrecker_bruiser",
+"name": "wrecker bruiser",
+"race": "gravelborn",
+"cls": "reaver",
+"level": 5,
+"glyph": "@",
+"color": "e06040",
+"disp": 40,
+"gold": 30,
+"hostile": true,
+"gear": [
+"iron_battleaxe",
+"ring_cuirass",
+"iron_helm"
+],
+"loot": "bandit",
+"generic": true
+},
+{
+"id": "hedge_witch",
+"name": "renegade hexer",
+"race": "varnic",
+"cls": "kilnmage",
+"level": 6,
+"glyph": "@",
+"color": "c060e0",
+"disp": 40,
+"gold": 30,
+"hostile": true,
+"gear": [
+"oak_staff",
+"robe_common"
+],
+"spells": [
+"cinder_dart",
+"stoneskin",
+"rime_lance"
+],
+"loot": "mage",
+"generic": true
+},
+{
+"id": "wrecker_chief",
+"name": "Mad Jorrik Tarhand",
+"race": "gravelborn",
+"cls": "reaver",
+"level": 8,
+"glyph": "@",
+"color": "ff4040",
+"disp": 40,
+"gold": 30,
+"hostile": true,
+"gear": [
+"steel_war_axe",
+"scale_cuirass",
+"iron_helm",
+"ring_shield",
+"ring_greaves"
+],
+"loot": "bandit_chief",
+"boss": true
+},
+{
+"id": "hollow_cultist",
+"name": "hollow cultist",
+"race": "cindermarked",
+"cls": "gravespeaker",
+"level": 7,
+"glyph": "@",
+"color": "ff6080",
+"disp": 40,
+"gold": 30,
+"hostile": true,
+"gear": [
+"steel_mace",
+"robe_common",
+"ring_cuirass"
+],
+"spells": [
+"cinder_dart",
+"call_ember_imp"
+],
+"loot": "mage",
+"generic": true
+},
+{
+"id": "warden_hesk",
+"name": "Warden Hesk",
+"race": "dalesman",
+"cls": "reaver",
+"level": 8,
+"glyph": "@",
+"color": "80a0ff",
+"disp": 50,
+"gold": 30,
+"faction": "reach_wardens",
+"gear": [
+"steel_longsword",
+"steel_cuirass",
+"steel_helm",
+"steel_shield"
+],
+"services": [
+"quests",
+"join"
+],
+"greet": "Papers. ...Fine. You're released into the Reach. Stay out of the Wreckers' way, or better, put them out of mine.",
+"topics": {
+"work": "The Wreckers in the grotto up the coast lure barges onto the flats. Their chief is a brute called Jorrik. The Wardens pay for his kind.",
+"Gull's Rest": "Mud, gulls, and a customs hut. Harrowmead is east along the road; Caldwick north-east past the barrows."
+}
+},
+{
+"id": "trader_mirelle",
+"name": "Mirelle Oakum",
+"race": "saltborn",
+"cls": "factor",
+"level": 5,
+"glyph": "@",
+"color": "e0c060",
+"disp": 45,
+"gold": 450,
+"services": [
+"barter",
+"repair"
+],
+"sells": "general",
+"greet": "Fresh off the barge? You'll want rope, bread and a blade. I sell two of the three.",
+"topics": {
+"rumors": "Old Sedge Barrow has been showing lights at night. The dead there were never restful."
+}
+},
+{
+"id": "fen_asha",
+"name": "Asha-of-the-Reeds",
+"race": "fenwalker",
+"cls": "wayfarer",
+"level": 6,
+"glyph": "@",
+"color": "60e0a0",
+"disp": 45,
+"gold": 200,
+"services": [
+"barter",
+"training"
+],
+"sells": "alchemist",
+"trains": [
+"alchemy",
+"restoration",
+"unarmored"
+],
+"greet": "The fen gives, if you know how to ask. Lily, sedge, saltcap. Bring a mortar.",
+"topics": {
+"alchemy": "Grind two things that share a virtue and you have a draught. The more you know, the more virtues you can read in a single leaf."
+}
+},
+{
+"id": "old_brann",
+"name": "Old Brann",
+"race": "dalesman",
+"cls": "reaver",
+"level": 9,
+"glyph": "@",
+"color": "c0c0c0",
+"disp": 40,
+"gold": 120,
+"services": [
+"training"
+],
+"trains": [
+"long_blade",
+"block",
+"athletics"
+],
+"greet": "Thirty years a caravan guard. I can teach you to keep your guts in, for coin."
+},
+{
+"id": "fisher_tull",
+"name": "Tull",
+"race": "saltborn",
+"cls": "marshwarden",
+"level": 2,
+"glyph": "@",
+"color": "a0b0c0",
+"disp": 40,
+"gold": 30,
+"greet": "Crabs bite, hoppers bite, striders bite worse. Welcome to the coast.",
+"topics": {
+"rumors": "Wreckers' Grotto is north along the beach. I don't fish near there."
+}
+},
+{
+"id": "smith_dorga",
+"name": "Dorga Ironhand",
+"race": "gravelborn",
+"cls": "reaver",
+"level": 10,
+"glyph": "@",
+"color": "ff9050",
+"disp": 40,
+"gold": 900,
+"services": [
+"barter",
+"repair",
+"training"
+],
+"sells": "smith",
+"trains": [
+"armorer",
+"blunt",
+"heavy_armor",
+"axe"
+],
+"greet": "If it has an edge or a rivet, I made it or I can mend it."
+},
+{
+"id": "covenant_marshal",
+"name": "Marshal Edda Vance",
+"race": "dalesman",
+"cls": "reaver",
+"level": 12,
+"glyph": "@",
+"color": "ff6060",
+"disp": 45,
+"gold": 30,
+"faction": "iron_covenant",
+"services": [
+"quests",
+"join",
+"training"
+],
+"trains": [
+"long_blade",
+"medium_armor",
+"spear"
+],
+"gear": [
+"steel_longsword",
+"scale_cuirass"
+],
+"greet": "The Iron Covenant takes contracts and keeps them. We could use another sword-arm.",
+"topics": {
+"Iron Covenant": "Mercenaries with a charter. We guard roads, clear dens, and never break a contract."
+}
+},
+{
+"id": "innkeep_pol",
+"name": "Pol Harrow",
+"race": "dalesman",
+"cls": "factor",
+"level": 4,
+"glyph": "@",
+"color": "e0b080",
+"disp": 50,
+"gold": 300,
+"services": [
+"barter",
+"rest"
+],
+"sells": "inn",
+"greet": "A bed is ten coin. The stew is free if you don't ask what's in it.",
+"topics": {
+"rumors": "They say a brass door stands open in the hills east of here. Undervault Kesh. Nothing that walks out of it is alive."
+}
+},
+{
+"id": "quiet_sela",
+"name": "Sela Threnn",
+"race": "hollin",
+"cls": "cutpurse",
+"level": 9,
+"glyph": "@",
+"color": "a080c0",
+"disp": 35,
+"gold": 400,
+"faction": "quiet_hand",
+"services": [
+"quests",
+"join",
+"training",
+"barter"
+],
+"sells": "thief",
+"trains": [
+"sneak",
+"security",
+"short_blade",
+"marksman"
+],
+"greet": "You don't see me, I don't see you. Unless you have nimble fingers, in which case sit down.",
+"topics": {
+"Quiet Hand": "We're a fellowship of people who dislike locks. Dues are light. Rules are few: don't kill on a job, don't rob the Hand."
+}
+},
+{
+"id": "farmer_wen",
+"name": "Goodwife Wen",
+"race": "dalesman",
+"cls": "wayfarer",
+"level": 2,
+"glyph": "@",
+"color": "a0c080",
+"disp": 40,
+"gold": 30,
+"greet": "The boars have been at the barley again. Ash boars, down from the burnt hills."
+},
+{
+"id": "tide_priest",
+"name": "Sister Maruin",
+"race": "fenwalker",
+"cls": "wayfarer",
+"level": 8,
+"glyph": "@",
+"color": "80e0ff",
+"disp": 55,
+"gold": 200,
+"faction": "tide_shrine",
+"services": [
+"quests",
+"join",
+"training",
+"spells",
+"heal"
+],
+"trains": [
+"restoration",
+"alteration",
+"speechcraft"
+],
+"teaches": [
+"mend",
+"greater_mend",
+"second_wind",
+"purge_venom",
+"purge_blight",
+"ward_flame",
+"stoneskin",
+"lightstep",
+"rebuke_dead"
+],
+"greet": "The Tide Mother takes all and returns all. Are you hurt, child? Sickness and sorrow are washed away here.",
+"topics": {
+"Tide Shrine": "We tend the sick, bury the drowned and keep the barrow-dead where they belong."
+}
+},
+{
+"id": "lantern_magister",
+"name": "Magister Ilvane Sorrel",
+"race": "varnic",
+"cls": "kilnmage",
+"level": 14,
+"glyph": "@",
+"color": "60a0ff",
+"disp": 40,
+"gold": 800,
+"faction": "lanternwrights",
+"services": [
+"quests",
+"join",
+"training",
+"spells",
+"spellmaking",
+"enchanting"
+],
+"trains": [
+"destruction",
+"mysticism",
+"enchant",
+"conjuration",
+"illusion"
+],
+"teaches": [
+"cinder_dart",
+"kiln_burst",
+"rime_lance",
+"storm_lash",
+"soul_bind",
+"unravel",
+"leech_touch",
+"anchor",
+"return",
+"sense_life",
+"call_marsh_wisp",
+"call_bone_thrall",
+"call_ember_imp",
+"ghost_blade",
+"dusk_veil",
+"unseen",
+"owl_sight",
+"glowmote",
+"mirror_haze",
+"soothe",
+"dread",
+"numbing_grasp",
+"hush",
+"silver_tongue",
+"tumbler_knock",
+"vault_knock",
+"ironbark",
+"millstone",
+"sap_strength",
+"leaden_limbs",
+"ox_heart",
+"keen_edge",
+"bog_rot"
+],
+"spells": [
+"storm_lash",
+"ironbark"
+],
+"greet": "The Lanternwrights keep the old knowledge lit. Membership has dues, duties, and a library.",
+"topics": {
+"Lanternwrights": "A college of practical sorcery. We study the Kesh ruins and what was lost when the makers went under."
+}
+},
+{
+"id": "enchanter_quill",
+"name": "Quill",
+"race": "hollin",
+"cls": "kilnmage",
+"level": 9,
+"glyph": "@",
+"color": "c0a0ff",
+"disp": 45,
+"gold": 700,
+"services": [
+"barter",
+"enchanting"
+],
+"sells": "mage",
+"greet": "Shards, scrolls, and settings. Mind the jars."
+},
+{
+"id": "armorer_vesk",
+"name": "Captain Vesk",
+"race": "cindermarked",
+"cls": "marshwarden",
+"level": 11,
+"glyph": "@",
+"color": "ffb060",
+"disp": 40,
+"gold": 1200,
+"services": [
+"barter",
+"repair",
+"training"
+],
+"sells": "armorer",
+"trains": [
+"marksman",
+"light_armor",
+"medium_armor"
+],
+"greet": "Garrison surplus. Don't ask which garrison."
+},
+{
+"id": "steward_caul",
+"name": "Steward Arlen Caul",
+"race": "varnic",
+"cls": "factor",
+"level": 10,
+"glyph": "@",
+"color": "ffe080",
+"disp": 35,
+"gold": 30,
+"faction": "house_morvane",
+"services": [
+"quests",
+"join",
+"training"
+],
+"trains": [
+"mercantile",
+"speechcraft"
+],
+"greet": "House Morvane holds the charter of Caldwick. We reward usefulness and remember slights.",
+"topics": {
+"House Morvane": "The oldest merchant house in the Reach. The river tolls, the salt pans and half the council are ours."
+}
+},
+{
+"id": "trader_bessa",
+"name": "Bessa Koll",
+"race": "dalesman",
+"cls": "factor",
+"level": 6,
+"glyph": "@",
+"color": "e0c060",
+"disp": 45,
+"gold": 600,
+"services": [
+"barter"
+],
+"sells": "general2",
+"greet": "Finest goods north of the fen. Second-finest prices."
+},
+{
+"id": "brawler_kott",
+"name": "Kott the Knuckle",
+"race": "gravelborn",
+"cls": "reaver",
+"level": 8,
+"glyph": "@",
+"color": "c0c0c0",
+"disp": 40,
+"gold": 100,
+"services": [
+"training"
+],
+"trains": [
+"hand_to_hand",
+"unarmored",
+"athletics"
+],
+"greet": "Hit me. No? Then pay me and I'll show you how."
+},
+{
+"id": "town_guard",
+"name": "Reach warden",
+"race": "dalesman",
+"cls": "reaver",
+"level": 9,
+"glyph": "@",
+"color": "6080e0",
+"disp": 50,
+"gold": 30,
+"guard": true,
+"generic": true,
+"gear": [
+"steel_longsword",
+"scale_cuirass",
+"iron_helm",
+"ring_shield"
+],
+"greet": "Keep the peace and we'll have no quarrel."
+},
+{
+"id": "townsfolk",
+"name": "townsperson",
+"race": "dalesman",
+"cls": "factor",
+"level": 1,
+"glyph": "@",
+"color": "d0c0a0",
+"disp": 40,
+"gold": 30,
+"generic": true,
+"greet": "Fair weather to you.",
+"topics": {
+"rumors": "Roads are safer than the fen, and the fen is safer than the barrows."
+}
+}
+]

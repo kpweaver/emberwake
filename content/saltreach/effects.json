@@ -1,0 +1,529 @@
+[
+{
+"id": "restore_health",
+"name": "Restore Health",
+"school": "restoration",
+"cost": 5,
+"kind": "tick",
+"stat": "hp",
+"sign": 1
+},
+{
+"id": "restore_fatigue",
+"name": "Restore Fatigue",
+"school": "restoration",
+"cost": 1,
+"kind": "tick",
+"stat": "fp",
+"sign": 1
+},
+{
+"id": "restore_magicka",
+"name": "Restore Magicka",
+"school": "restoration",
+"cost": 5,
+"kind": "tick",
+"stat": "mp",
+"sign": 1
+},
+{
+"id": "fortify_attribute",
+"name": "Fortify",
+"school": "restoration",
+"cost": 1,
+"kind": "mod",
+"arg": "attr"
+},
+{
+"id": "fortify_skill",
+"name": "Fortify",
+"school": "restoration",
+"cost": 1,
+"kind": "mod",
+"arg": "skill"
+},
+{
+"id": "fortify_health",
+"name": "Fortify Health",
+"school": "restoration",
+"cost": 1,
+"kind": "mod"
+},
+{
+"id": "fortify_magicka",
+"name": "Fortify Magicka",
+"school": "restoration",
+"cost": 1,
+"kind": "mod"
+},
+{
+"id": "fortify_fatigue",
+"name": "Fortify Fatigue",
+"school": "restoration",
+"cost": 0.5,
+"kind": "mod"
+},
+{
+"id": "fortify_max_magicka",
+"name": "Fortify Maximum Magicka",
+"school": "restoration",
+"cost": 10,
+"kind": "mod"
+},
+{
+"id": "fortify_attack",
+"name": "Fortify Attack",
+"school": "restoration",
+"cost": 1,
+"kind": "mod"
+},
+{
+"id": "resist_fire",
+"name": "Resist Fire",
+"school": "restoration",
+"cost": 2,
+"kind": "mod"
+},
+{
+"id": "resist_frost",
+"name": "Resist Frost",
+"school": "restoration",
+"cost": 2,
+"kind": "mod"
+},
+{
+"id": "resist_shock",
+"name": "Resist Shock",
+"school": "restoration",
+"cost": 2,
+"kind": "mod"
+},
+{
+"id": "resist_poison",
+"name": "Resist Poison",
+"school": "restoration",
+"cost": 2,
+"kind": "mod"
+},
+{
+"id": "resist_magicka",
+"name": "Resist Magicka",
+"school": "restoration",
+"cost": 2,
+"kind": "mod"
+},
+{
+"id": "resist_disease",
+"name": "Resist Disease",
+"school": "restoration",
+"cost": 2,
+"kind": "mod"
+},
+{
+"id": "cure_disease",
+"name": "Cure Disease",
+"school": "restoration",
+"cost": 300,
+"kind": "special",
+"no_mag": true,
+"no_dur": true
+},
+{
+"id": "cure_poison",
+"name": "Cure Poison",
+"school": "restoration",
+"cost": 100,
+"kind": "special",
+"no_mag": true,
+"no_dur": true
+},
+{
+"id": "fire_damage",
+"name": "Fire Damage",
+"school": "destruction",
+"cost": 5,
+"kind": "tick",
+"stat": "hp",
+"sign": -1,
+"resist": "fire",
+"harmful": true,
+"fx": "ff6020"
+},
+{
+"id": "frost_damage",
+"name": "Frost Damage",
+"school": "destruction",
+"cost": 5,
+"kind": "tick",
+"stat": "hp",
+"sign": -1,
+"resist": "frost",
+"harmful": true,
+"fx": "80d0ff"
+},
+{
+"id": "shock_damage",
+"name": "Shock Damage",
+"school": "destruction",
+"cost": 7,
+"kind": "tick",
+"stat": "hp",
+"sign": -1,
+"resist": "shock",
+"harmful": true,
+"fx": "f0f060"
+},
+{
+"id": "poison",
+"name": "Poison",
+"school": "destruction",
+"cost": 9,
+"kind": "tick",
+"stat": "hp",
+"sign": -1,
+"resist": "poison",
+"harmful": true,
+"fx": "60c040"
+},
+{
+"id": "damage_health",
+"name": "Damage Health",
+"school": "destruction",
+"cost": 8,
+"kind": "tick",
+"stat": "hp",
+"sign": -1,
+"resist": "magicka",
+"harmful": true,
+"fx": "c040c0"
+},
+{
+"id": "damage_fatigue",
+"name": "Damage Fatigue",
+"school": "destruction",
+"cost": 4,
+"kind": "tick",
+"stat": "fp",
+"sign": -1,
+"resist": "magicka",
+"harmful": true
+},
+{
+"id": "drain_attribute",
+"name": "Drain",
+"school": "destruction",
+"cost": 1,
+"kind": "mod",
+"arg": "attr",
+"resist": "magicka",
+"harmful": true
+},
+{
+"id": "drain_skill",
+"name": "Drain",
+"school": "destruction",
+"cost": 1,
+"kind": "mod",
+"arg": "skill",
+"resist": "magicka",
+"harmful": true
+},
+{
+"id": "drain_health",
+"name": "Drain Health",
+"school": "destruction",
+"cost": 4,
+"kind": "mod",
+"resist": "magicka",
+"harmful": true
+},
+{
+"id": "drain_fatigue",
+"name": "Drain Fatigue",
+"school": "destruction",
+"cost": 2,
+"kind": "mod",
+"resist": "magicka",
+"harmful": true
+},
+{
+"id": "weakness_fire",
+"name": "Weakness to Fire",
+"school": "destruction",
+"cost": 2,
+"kind": "mod",
+"resist": "magicka",
+"harmful": true
+},
+{
+"id": "weakness_frost",
+"name": "Weakness to Frost",
+"school": "destruction",
+"cost": 2,
+"kind": "mod",
+"resist": "magicka",
+"harmful": true
+},
+{
+"id": "weakness_shock",
+"name": "Weakness to Shock",
+"school": "destruction",
+"cost": 2,
+"kind": "mod",
+"resist": "magicka",
+"harmful": true
+},
+{
+"id": "weakness_poison",
+"name": "Weakness to Poison",
+"school": "destruction",
+"cost": 2,
+"kind": "mod",
+"resist": "magicka",
+"harmful": true
+},
+{
+"id": "weakness_magicka",
+"name": "Weakness to Magicka",
+"school": "destruction",
+"cost": 2,
+"kind": "mod",
+"harmful": true
+},
+{
+"id": "shield",
+"name": "Shield",
+"school": "alteration",
+"cost": 2,
+"kind": "mod"
+},
+{
+"id": "burden",
+"name": "Burden",
+"school": "alteration",
+"cost": 1,
+"kind": "mod",
+"resist": "magicka",
+"harmful": true
+},
+{
+"id": "feather",
+"name": "Feather",
+"school": "alteration",
+"cost": 1,
+"kind": "mod"
+},
+{
+"id": "open",
+"name": "Open",
+"school": "alteration",
+"cost": 6,
+"kind": "special",
+"no_dur": true
+},
+{
+"id": "lock",
+"name": "Lock",
+"school": "alteration",
+"cost": 2,
+"kind": "special",
+"no_dur": true
+},
+{
+"id": "sanctuary",
+"name": "Sanctuary",
+"school": "illusion",
+"cost": 1,
+"kind": "mod"
+},
+{
+"id": "chameleon",
+"name": "Chameleon",
+"school": "illusion",
+"cost": 1,
+"kind": "mod"
+},
+{
+"id": "invisibility",
+"name": "Invisibility",
+"school": "illusion",
+"cost": 20,
+"kind": "mod",
+"no_mag": true
+},
+{
+"id": "night_eye",
+"name": "Night Eye",
+"school": "illusion",
+"cost": 0.2,
+"kind": "mod"
+},
+{
+"id": "light",
+"name": "Light",
+"school": "illusion",
+"cost": 0.2,
+"kind": "mod"
+},
+{
+"id": "blind",
+"name": "Blind",
+"school": "illusion",
+"cost": 1,
+"kind": "mod",
+"resist": "magicka",
+"harmful": true
+},
+{
+"id": "sound",
+"name": "Sound",
+"school": "illusion",
+"cost": 3,
+"kind": "mod",
+"resist": "magicka",
+"harmful": true
+},
+{
+"id": "silence",
+"name": "Silence",
+"school": "illusion",
+"cost": 40,
+"kind": "mod",
+"no_mag": true,
+"resist": "magicka",
+"harmful": true
+},
+{
+"id": "paralyze",
+"name": "Paralyze",
+"school": "illusion",
+"cost": 40,
+"kind": "mod",
+"no_mag": true,
+"resist": "magicka",
+"harmful": true
+},
+{
+"id": "calm",
+"name": "Calm",
+"school": "illusion",
+"cost": 1,
+"kind": "mod",
+"harmful": false,
+"mind": true
+},
+{
+"id": "frenzy",
+"name": "Frenzy",
+"school": "illusion",
+"cost": 1,
+"kind": "mod",
+"harmful": true,
+"mind": true
+},
+{
+"id": "demoralize",
+"name": "Demoralize",
+"school": "illusion",
+"cost": 1,
+"kind": "mod",
+"harmful": true,
+"mind": true
+},
+{
+"id": "charm",
+"name": "Charm",
+"school": "illusion",
+"cost": 5,
+"kind": "mod"
+},
+{
+"id": "turn_undead",
+"name": "Turn Undead",
+"school": "conjuration",
+"cost": 0.2,
+"kind": "mod",
+"harmful": true,
+"mind": true
+},
+{
+"id": "summon",
+"name": "Summon",
+"school": "conjuration",
+"cost": 20,
+"kind": "special",
+"arg": "creature",
+"no_mag": true
+},
+{
+"id": "bound_weapon",
+"name": "Bound",
+"school": "conjuration",
+"cost": 2,
+"kind": "special",
+"arg": "item",
+"no_mag": true
+},
+{
+"id": "soul_bind",
+"name": "Soul Bind",
+"school": "mysticism",
+"cost": 2,
+"kind": "mod",
+"no_mag": true
+},
+{
+"id": "dispel",
+"name": "Dispel",
+"school": "mysticism",
+"cost": 5,
+"kind": "special",
+"no_dur": true
+},
+{
+"id": "absorb_health",
+"name": "Absorb Health",
+"school": "mysticism",
+"cost": 8,
+"kind": "tick",
+"stat": "hp",
+"sign": -1,
+"resist": "magicka",
+"harmful": true,
+"absorb": true,
+"fx": "a020a0"
+},
+{
+"id": "detect_life",
+"name": "Detect Life",
+"school": "mysticism",
+"cost": 0.75,
+"kind": "mod"
+},
+{
+"id": "anchor",
+"name": "Anchor",
+"school": "mysticism",
+"cost": 350,
+"kind": "special",
+"no_mag": true,
+"no_dur": true
+},
+{
+"id": "return",
+"name": "Return",
+"school": "mysticism",
+"cost": 350,
+"kind": "special",
+"no_mag": true,
+"no_dur": true
+},
+{
+"id": "bound_item",
+"name": "Bound Weapon",
+"school": "conjuration",
+"cost": 2,
+"kind": "mod",
+"no_mag": true
+}
+]

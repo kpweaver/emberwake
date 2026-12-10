@@ -1,0 +1,151 @@
+[
+{
+"id": "q_wreckers",
+"giver": "warden_hesk",
+"faction": "reach_wardens",
+"rank": 0,
+"title": "The Wreckers' Chief",
+"offer": "Jorrik Tarhand runs the Wreckers out of the grotto north along the beach. End him and the Reach pays 150 coin.",
+"type": "kill",
+"target": "wrecker_chief",
+"dungeon": "wreckers_grotto",
+"done": "Jorrik's dead? The barges will sleep easier. Here's your coin, and the Wardens' thanks.",
+"gold": 150,
+"rep": 10,
+"items": [
+"potion_mending_strong"
+]
+},
+{
+"id": "q_silk",
+"giver": "warden_hesk",
+"faction": "reach_wardens",
+"rank": 1,
+"title": "Contraband",
+"offer": "The Wreckers took a bolt of silk off a Morvane barge. It's evidence. Bring it back from the grotto.",
+"type": "fetch",
+"target": "smuggled_silk",
+"dungeon": "wreckers_grotto",
+"done": "That's the Morvane seal on the selvage, all right.",
+"gold": 120,
+"rep": 10
+},
+{
+"id": "q_boars",
+"giver": "covenant_marshal",
+"faction": "iron_covenant",
+"rank": 0,
+"title": "Cinderhill Den",
+"offer": "Something in the den north of here is driving boars onto the farms. Kill what leads the pack.",
+"type": "kill",
+"target": "reed_stalker",
+"dungeon": "boar_den",
+"done": "A reed stalker, this far inland? Good work. Contract paid.",
+"gold": 140,
+"rep": 10
+},
+{
+"id": "q_kesh",
+"giver": "covenant_marshal",
+"faction": "iron_covenant",
+"rank": 1,
+"title": "The Warden-Engine",
+"offer": "The Lanternwrights want Undervault Kesh made safe. Destroy the engine that guards its lowest hall.",
+"type": "kill",
+"target": "kesh_warden",
+"dungeon": "undervault_kesh",
+"done": "You broke the Warden-Engine. The Covenant will sing of that, in our tuneless way.",
+"gold": 600,
+"rep": 20,
+"items": [
+"steel_greatsword"
+]
+},
+{
+"id": "q_ledger",
+"giver": "quiet_sela",
+"faction": "quiet_hand",
+"rank": 0,
+"title": "A Matter of Record",
+"offer": "A tax ledger went into Thornmound with a dead clerk. The Hand would like it found before the Morvanes find it.",
+"type": "fetch",
+"target": "tax_ledger",
+"dungeon": "wight_barrow",
+"done": "Lovely. So many names. You've a future, friend.",
+"gold": 200,
+"rep": 10,
+"items": [
+"lockpick_fine"
+]
+},
+{
+"id": "q_seal",
+"giver": "tide_priest",
+"faction": "tide_shrine",
+"rank": 0,
+"title": "The Restless King",
+"offer": "Othrem, the barrow-king, walks again in Sedge Barrow. Lay him down and bring me his seal, that I may bind the mound.",
+"type": "fetch",
+"target": "barrow_seal",
+"dungeon": "sedge_barrow",
+"done": "The Tide Mother receives him. You have done a holy thing.",
+"gold": 250,
+"rep": 15,
+"items": [
+"scroll_purge",
+"potion_mending_strong"
+]
+},
+{
+"id": "q_resonator",
+"giver": "lantern_magister",
+"faction": "lanternwrights",
+"rank": 0,
+"title": "The Kesh Resonator",
+"offer": "Deep in Undervault Kesh lies a resonator, a maker's device. Recover it intact.",
+"type": "fetch",
+"target": "resonator",
+"dungeon": "undervault_kesh",
+"done": "Intact! Do you know what this means? No, of course not. Take this.",
+"gold": 500,
+"rep": 20,
+"items": [
+"soulgem_greater",
+"ring_silver"
+]
+},
+{
+"id": "q_idol",
+"giver": "steward_caul",
+"faction": "house_morvane",
+"rank": 0,
+"title": "The Hollow King's Idol",
+"offer": "A cult in the eastern shrine holds an idol my House wants removed from the world's attention. Bring it to me.",
+"type": "fetch",
+"target": "hollow_idol",
+"dungeon": "hollow_shrine",
+"done": "House Morvane is in your debt. We pay our debts.",
+"gold": 1200,
+"rep": 25,
+"items": [
+"ring_warding"
+]
+},
+{
+"id": "q_herald",
+"giver": "tide_priest",
+"faction": "tide_shrine",
+"rank": 1,
+"title": "Silence the Herald",
+"offer": "The Herald of the Hollow King gathers the lost in the eastern shrine. It must be unmade.",
+"type": "kill",
+"target": "hollow_herald",
+"dungeon": "hollow_shrine",
+"done": "The Reach breathes again. Go with the tide.",
+"gold": 1000,
+"rep": 30,
+"items": [
+"embertongue"
+]
+}
+]

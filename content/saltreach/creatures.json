@@ -1,0 +1,629 @@
+[
+{
+"id": "mud_rat",
+"name": "mud rat",
+"glyph": "r",
+"color": "a08060",
+"level": 1,
+"hp": 12,
+"combat": 20,
+"magic": 5,
+"stealth": 30,
+"dmg": [
+1,
+4
+],
+"spd": 45,
+"ar": 0,
+"fp": 200,
+"mp": 0,
+"soul": 10,
+"atk_speed": 1.0,
+"loot": "rat",
+"attrs": {
+"str": 20,
+"agi": 40
+},
+"disease": "swamp_ague"
+},
+{
+"id": "shore_crab",
+"name": "shore crab",
+"glyph": "c",
+"color": "e07050",
+"level": 1,
+"hp": 18,
+"combat": 25,
+"magic": 5,
+"stealth": 10,
+"dmg": [
+2,
+6
+],
+"spd": 20,
+"ar": 8,
+"fp": 200,
+"mp": 0,
+"soul": 10,
+"atk_speed": 1.0,
+"loot": "crab",
+"attrs": {
+"str": 35,
+"agi": 20
+}
+},
+{
+"id": "marsh_hopper",
+"name": "marsh hopper",
+"glyph": "h",
+"color": "70c050",
+"level": 2,
+"hp": 22,
+"combat": 30,
+"magic": 5,
+"stealth": 30,
+"dmg": [
+2,
+7
+],
+"spd": 55,
+"ar": 0,
+"fp": 200,
+"mp": 0,
+"soul": 15,
+"atk_speed": 1.0,
+"loot": "hopper",
+"attrs": {
+"agi": 50
+}
+},
+{
+"id": "bog_strider",
+"name": "bog strider",
+"glyph": "S",
+"color": "608040",
+"level": 4,
+"hp": 45,
+"combat": 45,
+"magic": 10,
+"stealth": 30,
+"dmg": [
+4,
+12
+],
+"spd": 45,
+"ar": 5,
+"fp": 200,
+"mp": 0,
+"soul": 40,
+"atk_speed": 1.0,
+"loot": "strider",
+"attrs": {
+"str": 55
+},
+"onhit": {
+"eff": "poison",
+"min": 1,
+"max": 2,
+"dur": 8
+},
+"onhit_chance": 30
+},
+{
+"id": "marsh_hound",
+"name": "marsh hound",
+"glyph": "d",
+"color": "b08040",
+"level": 3,
+"hp": 32,
+"combat": 40,
+"magic": 5,
+"stealth": 40,
+"dmg": [
+3,
+10
+],
+"spd": 65,
+"ar": 0,
+"fp": 200,
+"mp": 0,
+"soul": 20,
+"atk_speed": 1.0,
+"loot": "hound",
+"attrs": {
+"agi": 55
+},
+"disease": "marsh_mange"
+},
+{
+"id": "reed_stalker",
+"name": "reed stalker",
+"glyph": "f",
+"color": "c0a030",
+"level": 6,
+"hp": 60,
+"combat": 55,
+"magic": 10,
+"stealth": 70,
+"dmg": [
+5,
+16
+],
+"spd": 70,
+"ar": 0,
+"fp": 200,
+"mp": 0,
+"soul": 50,
+"atk_speed": 1.4,
+"loot": "hound",
+"attrs": {
+"agi": 70,
+"str": 55
+}
+},
+{
+"id": "ash_boar",
+"name": "ash boar",
+"glyph": "b",
+"color": "806050",
+"level": 5,
+"hp": 70,
+"combat": 50,
+"magic": 5,
+"stealth": 10,
+"dmg": [
+5,
+15
+],
+"spd": 50,
+"ar": 10,
+"fp": 200,
+"mp": 0,
+"soul": 30,
+"atk_speed": 1.0,
+"loot": "boar",
+"attrs": {
+"str": 70,
+"end": 70
+}
+},
+{
+"id": "marsh_wisp",
+"name": "marsh wisp",
+"glyph": "w",
+"color": "c0ffff",
+"level": 3,
+"hp": 25,
+"combat": 20,
+"magic": 50,
+"stealth": 60,
+"dmg": [
+1,
+4
+],
+"spd": 60,
+"ar": 0,
+"fp": 200,
+"mp": 40,
+"soul": 30,
+"atk_speed": 1.0,
+"loot": "wisp",
+"spells": [
+"cr_wisp_spark"
+],
+"abilities": [
+{
+"eff": "resist_shock",
+"mag": 100
+},
+{
+"eff": "sanctuary",
+"mag": 20
+}
+]
+},
+{
+"id": "bone_thrall",
+"name": "bone thrall",
+"glyph": "z",
+"color": "e0e0d0",
+"level": 3,
+"hp": 38,
+"combat": 42,
+"magic": 5,
+"stealth": 10,
+"dmg": [
+3,
+11
+],
+"spd": 35,
+"ar": 5,
+"fp": 200,
+"mp": 0,
+"soul": 25,
+"atk_speed": 1.0,
+"loot": "bones",
+"undead": true,
+"abilities": [
+{
+"eff": "resist_frost",
+"mag": 100
+},
+{
+"eff": "resist_poison",
+"mag": 100
+},
+{
+"eff": "weakness_fire",
+"mag": 25
+}
+]
+},
+{
+"id": "barrow_guard",
+"name": "barrow guard",
+"glyph": "Z",
+"color": "d0d0a0",
+"level": 7,
+"hp": 80,
+"combat": 62,
+"magic": 10,
+"stealth": 10,
+"dmg": [
+6,
+20
+],
+"spd": 40,
+"ar": 25,
+"fp": 200,
+"mp": 0,
+"soul": 60,
+"atk_speed": 1.0,
+"loot": "barrow",
+"undead": true,
+"abilities": [
+{
+"eff": "resist_frost",
+"mag": 100
+},
+{
+"eff": "resist_poison",
+"mag": 100
+}
+]
+},
+{
+"id": "pale_shade",
+"name": "pale shade",
+"glyph": "G",
+"color": "a0b0ff",
+"level": 6,
+"hp": 55,
+"combat": 40,
+"magic": 60,
+"stealth": 50,
+"dmg": [
+4,
+12
+],
+"spd": 45,
+"ar": 0,
+"fp": 200,
+"mp": 80,
+"soul": 70,
+"atk_speed": 1.0,
+"loot": "shade",
+"undead": true,
+"spells": [
+"cr_grave_chill"
+],
+"abilities": [
+{
+"eff": "resist_frost",
+"mag": 100
+},
+{
+"eff": "resist_poison",
+"mag": 100
+},
+{
+"eff": "sanctuary",
+"mag": 25
+},
+{
+"eff": "weakness_fire",
+"mag": 50
+}
+]
+},
+{
+"id": "barrow_king",
+"name": "Barrow-King Othrem",
+"glyph": "K",
+"color": "ffe080",
+"level": 11,
+"hp": 170,
+"combat": 75,
+"magic": 60,
+"stealth": 20,
+"dmg": [
+10,
+30
+],
+"spd": 40,
+"ar": 35,
+"fp": 200,
+"mp": 120,
+"soul": 150,
+"atk_speed": 1.0,
+"loot": "barrow_king",
+"undead": true,
+"spells": [
+"cr_grave_chill",
+"cr_hex"
+],
+"abilities": [
+{
+"eff": "resist_frost",
+"mag": 100
+},
+{
+"eff": "resist_poison",
+"mag": 100
+}
+],
+"boss": true
+},
+{
+"id": "brass_scuttler",
+"name": "brass scuttler",
+"glyph": "x",
+"color": "c8a040",
+"level": 4,
+"hp": 40,
+"combat": 40,
+"magic": 5,
+"stealth": 20,
+"dmg": [
+3,
+12
+],
+"spd": 60,
+"ar": 30,
+"fp": 200,
+"mp": 0,
+"soul": 0,
+"atk_speed": 1.0,
+"loot": "brass",
+"construct": true,
+"abilities": [
+{
+"eff": "resist_poison",
+"mag": 100
+},
+{
+"eff": "resist_frost",
+"mag": 50
+},
+{
+"eff": "weakness_shock",
+"mag": 50
+}
+]
+},
+{
+"id": "brass_sentinel",
+"name": "brass sentinel",
+"glyph": "X",
+"color": "e0b040",
+"level": 9,
+"hp": 120,
+"combat": 65,
+"magic": 5,
+"stealth": 5,
+"dmg": [
+8,
+28
+],
+"spd": 30,
+"ar": 60,
+"fp": 200,
+"mp": 0,
+"soul": 0,
+"atk_speed": 0.8,
+"loot": "brass",
+"construct": true,
+"abilities": [
+{
+"eff": "resist_poison",
+"mag": 100
+},
+{
+"eff": "resist_frost",
+"mag": 50
+},
+{
+"eff": "weakness_shock",
+"mag": 50
+}
+]
+},
+{
+"id": "kesh_warden",
+"name": "Kesh Warden-Engine",
+"glyph": "W",
+"color": "fff080",
+"level": 13,
+"hp": 220,
+"combat": 78,
+"magic": 5,
+"stealth": 5,
+"dmg": [
+12,
+36
+],
+"spd": 35,
+"ar": 80,
+"fp": 200,
+"mp": 0,
+"soul": 0,
+"atk_speed": 0.9,
+"loot": "brass_boss",
+"construct": true,
+"abilities": [
+{
+"eff": "resist_poison",
+"mag": 100
+},
+{
+"eff": "resist_frost",
+"mag": 50
+},
+{
+"eff": "weakness_shock",
+"mag": 50
+}
+],
+"boss": true
+},
+{
+"id": "ember_imp",
+"name": "ember imp",
+"glyph": "i",
+"color": "ff7030",
+"level": 5,
+"hp": 40,
+"combat": 35,
+"magic": 55,
+"stealth": 50,
+"dmg": [
+3,
+9
+],
+"spd": 60,
+"ar": 0,
+"fp": 200,
+"mp": 60,
+"soul": 60,
+"atk_speed": 1.0,
+"loot": "imp",
+"spells": [
+"cr_emberspit"
+],
+"abilities": [
+{
+"eff": "resist_fire",
+"mag": 100
+},
+{
+"eff": "weakness_frost",
+"mag": 50
+}
+]
+},
+{
+"id": "hollow_knight",
+"name": "hollow knight",
+"glyph": "H",
+"color": "c03050",
+"level": 10,
+"hp": 130,
+"combat": 72,
+"magic": 30,
+"stealth": 20,
+"dmg": [
+9,
+28
+],
+"spd": 45,
+"ar": 50,
+"fp": 200,
+"mp": 40,
+"soul": 120,
+"atk_speed": 1.0,
+"loot": "hollow",
+"abilities": [
+{
+"eff": "resist_fire",
+"mag": 75
+},
+{
+"eff": "resist_magicka",
+"mag": 25
+}
+]
+},
+{
+"id": "hollow_seer",
+"name": "hollow seer",
+"glyph": "e",
+"color": "ff50a0",
+"level": 9,
+"hp": 85,
+"combat": 45,
+"magic": 75,
+"stealth": 40,
+"dmg": [
+4,
+14
+],
+"spd": 45,
+"ar": 15,
+"fp": 200,
+"mp": 160,
+"soul": 120,
+"atk_speed": 1.0,
+"loot": "hollow",
+"spells": [
+"cr_hollowfire",
+"cr_hex"
+],
+"abilities": [
+{
+"eff": "resist_fire",
+"mag": 75
+},
+{
+"eff": "resist_magicka",
+"mag": 25
+}
+]
+},
+{
+"id": "hollow_herald",
+"name": "Herald of the Hollow King",
+"glyph": "D",
+"color": "ff2040",
+"level": 15,
+"hp": 280,
+"combat": 85,
+"magic": 80,
+"stealth": 40,
+"dmg": [
+14,
+40
+],
+"spd": 50,
+"ar": 60,
+"fp": 200,
+"mp": 220,
+"soul": 240,
+"atk_speed": 1.0,
+"loot": "hollow_boss",
+"spells": [
+"cr_hollowfire",
+"cr_hex"
+],
+"abilities": [
+{
+"eff": "resist_fire",
+"mag": 100
+},
+{
+"eff": "resist_magicka",
+"mag": 40
+}
+],
+"boss": true
+}
+]
